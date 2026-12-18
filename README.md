@@ -10,6 +10,8 @@ Browser-based ADB toolkit with a bold editorial design and 4 themes. No install.
 2. Open the site in **desktop Chrome or Edge** (HTTPS, so GitHub Pages works).
 3. Click **Connect device**, then tap **Allow** on the phone.
 
+## live website - [ADBENTO](https://mighty-jerry.github.io/ADBENTO/).
+
 ## Can't connect?
 - Run `adb kill-server` and close scrcpy / Android Studio. Only one program can use the phone.
 - **"Already in use" on Linux:** eject the phone in your file manager (MTP), run `adb kill-server; pkill adb; pkill gvfsd-mtp`, and set USB mode to No data transfer.
