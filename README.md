@@ -1,6 +1,7 @@
 # ADBENTO
 
 **Made by Jashan**
+
 Browser-based ADB toolkit with a bold editorial design and 4 themes. No install.
 
 **Features:** real scrcpy mirroring (WebCodecs/WebGL, up to 60 fps) with touch, swipe, scroll and keyboard control · resizable screen · **phone screen off while mirroring** (saves battery) · rotate, notifications, screenshot, fullscreen · shell · logcat · app manager · APK install (drag & drop) · file browser with upload/download · wireless ADB · quick tools.
